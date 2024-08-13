@@ -30,7 +30,7 @@ This section will guide you through the initial setup and configuration required
 
 Before you begin, make sure you have the following tools installed:
 
-- **Node.js** (v14.x or higher)
+- **Node.js** (v18.x or higher)
 - **MongoDB** (v4.x or higher)
 - **Redis** (optional, but recommended for caching)
 - **Git** (for version control)
@@ -41,8 +41,8 @@ Before you begin, make sure you have the following tools installed:
 First, clone the Oculus repository from GitHub to your local machine:
 
 ```bash
-git clone https://github.com/YourUsername/Oculus.git
-cd Oculus
+git clone https://github.com/johnlivingprooff/oculus.git
+cd oculus
 ```
 
 ### **Step 2: Install Dependencies**
