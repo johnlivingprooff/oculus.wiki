@@ -1,7 +1,3 @@
-### **1. Home Page**
-
----
-
 # Oculus Project Wiki
 
 Welcome to the official Oculus Project Wiki! This space serves as a comprehensive guide to help you navigate through the various aspects of the project, from getting started to contributing and everything in between.
@@ -20,10 +16,6 @@ Oculus is an innovative SaaS solution designed to revolutionize the agricultural
 7. [Roadmap](#roadmap)
 8. [License](#license)
 9. [Acknowledgements](#acknowledgements)
-
----
-
-### **2. Getting Started**
 
 ---
 
