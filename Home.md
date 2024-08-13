@@ -18,6 +18,7 @@ Oculus is an innovative SaaS solution designed to revolutionize the agricultural
 9. [Acknowledgements](#acknowledgements)
 
 ---
+<a name="getting-started"></a>
 
 # Getting Started with Oculus
 
